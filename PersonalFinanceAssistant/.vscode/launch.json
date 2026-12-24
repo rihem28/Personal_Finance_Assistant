@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Personal Finance Assistant",
+      "request": "launch",
+      "mainClass": "FinanceApplication",
+      "projectName": "PersonalFinanceAssistant"
+    },
+    {
+      "type": "java",
+      "name": "Run Demo Scenarios",
+      "request": "launch",
+      "mainClass": "FinanceApplication",
+      "args": "--demo",
+      "projectName": "PersonalFinanceAssistant"
+    }
+  ]
+}
